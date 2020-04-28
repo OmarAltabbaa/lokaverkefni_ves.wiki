@@ -6,4 +6,8 @@
 
 ### Ég byrjaði að tengja servó mótorinn og bæta sérstaka kóðanum í honum við DC mótorinn og bæta einnig við ultrasonic.
 
+## 28/4/20
 
+### myndbond 
+
+[myndbond](http://youtu.be/YTy3XlbU5ZY?hd=1)
