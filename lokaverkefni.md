@@ -11,3 +11,7 @@
 ### myndbond 
 
 [myndbond](http://youtu.be/YTy3XlbU5ZY?hd=1)
+
+## fysti koði
+
+[koði](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/bil1.ino)
