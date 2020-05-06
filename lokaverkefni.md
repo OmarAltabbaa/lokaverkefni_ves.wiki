@@ -34,3 +34,4 @@
 
 ## 3d design fyrir bill
 
+[3d bill](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/bill.stl)
