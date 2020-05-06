@@ -36,10 +36,10 @@
 
 [3d bill](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/bill.stl)
 
-![https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/2020-05-06%20065114.png](mynd)
+![mynd](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/2020-05-06%20065114.png)
 
 ## 3d design fyrir remot 
 
 [3d remot](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/remot.stl)
 
-![https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/211233020-05-06%20065419.png](mynd)
+![mynd](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/211233020-05-06%20065419.png)
