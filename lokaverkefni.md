@@ -31,3 +31,6 @@
 ## koði fyrir remot
 
 [remot koði](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/Remote.ino)
+
+## 3d design fyrir bill
+
