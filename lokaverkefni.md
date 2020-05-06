@@ -35,3 +35,7 @@
 ## 3d design fyrir bill
 
 [3d bill](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/bill.stl)
+
+## 3d design fyrir remot 
+
+[3d remot](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/remot.stl)
