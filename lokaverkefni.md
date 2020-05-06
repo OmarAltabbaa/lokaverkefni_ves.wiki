@@ -27,3 +27,7 @@
 ## koði fyrir bilinn
 
 [bill koði](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/bill.ino)
+
+## koði fyrir remot
+
+[remot koði](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/Remote.ino)
