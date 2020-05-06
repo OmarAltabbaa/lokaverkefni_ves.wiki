@@ -34,12 +34,12 @@
 
 ## 3d design fyrir bill
 
-[3d bill](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/bill.stl)
+[Smellu her: 3d bill](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/bill.stl)
 
 ![mynd](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/2020-05-06%20065114.png)
 
 ## 3d design fyrir remot 
 
-[3d remot](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/remot.stl)
+[Smellu her: 3d remot](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/remot.stl)
 
 ![mynd](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/211233020-05-06%20065419.png)
