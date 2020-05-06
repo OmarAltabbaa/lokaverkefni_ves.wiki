@@ -16,6 +16,10 @@
 
 [koði](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/bil1.ino)
 
+##mynd 
+
+![mynd](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/Annotation%202020-05-06%20061242.png)
+
 ## myndbond 
 
 [myndbond](http://youtu.be/tmOOlPsFPn0?hd=1)
