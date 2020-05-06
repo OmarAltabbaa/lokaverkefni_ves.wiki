@@ -23,3 +23,7 @@
 ## myndbond 
 
 [myndbond](http://youtu.be/tmOOlPsFPn0?hd=1)
+
+## koði fyrir bilinn
+
+[bill koði](https://github.com/OmarAltabbaa/lokaverkefni_ves/blob/master/bill.ino)
